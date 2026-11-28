@@ -13,7 +13,7 @@ and asks before anything risky. Not released yet.
 
 ---
 
-Everything here is MIT-licensed. Questions: hello@sudoleet.com.
+The code is MIT-licensed; the speech model files are CC-BY-4.0. Questions: hello@sudoleet.com.
 Security reports: see SECURITY.md in each repository.
 
 <sub>sudoleet is a trade name of Ninth Lantern LLC. Not affiliated with Anthropic, NVIDIA, Microsoft or Apple.</sub>
